@@ -50,6 +50,7 @@ h1, h2, h3 { font-family: "Archivo Black", "Arial Black", sans-serif; font-weigh
 .sekmeler button[aria-selected="true"] { background: var(--turuncu); border-color: var(--turuncu); color: #1a0c04; }
 .vitrin { margin: 0; border-radius: 20px; overflow: hidden; border: 1px solid var(--cizgi); background: var(--kart); }
 .vitrin img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.vitrin-video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
 .vitrin figcaption { padding: 16px 22px 20px; }
 .vitrin small { color: var(--altin); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .75rem; }
 .vitrin h3 { margin: 2px 0 4px; font-size: clamp(1rem, 2.6vw, 1.4rem); }

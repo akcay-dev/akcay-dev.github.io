@@ -53,7 +53,8 @@
       <p lang="en">Nostalgic pixel art, smooth fight animations and packed menus.</p>
     </div>
     <div class="sekmeler" role="tablist">
-      <button role="tab" data-sekme="0" aria-selected="true"><span lang="tr">Arena Dövüşü</span><span lang="en">Arena Fight</span></button>
+      <button role="tab" data-sekme="video" aria-selected="true"><span lang="tr">Tanıtım Videosu</span><span lang="en">Trailer</span></button>
+      <button role="tab" data-sekme="0" aria-selected="false"><span lang="tr">Arena Dövüşü</span><span lang="en">Arena Fight</span></button>
       <button role="tab" data-sekme="1" aria-selected="false"><span lang="tr">Maç Sonu</span><span lang="en">Match Result</span></button>
       <button role="tab" data-sekme="2" aria-selected="false"><span lang="tr">Dövüş modları</span><span lang="en">Fight modes</span></button>
       <button role="tab" data-sekme="3" aria-selected="false"><span lang="tr">Dünya Turu</span><span lang="en">World Tour</span></button>
@@ -65,7 +66,10 @@
       <button role="tab" data-sekme="9" aria-selected="false"><span lang="tr">Koleksiyon</span><span lang="en">Collection</span></button>
     </div>
 
-    <figure class="vitrin" data-panel="0">
+    <div class="vitrin" data-panel="video">
+      <iframe class="vitrin-video" src="https://www.youtube-nocookie.com/embed/ZFozj9ZJEas" title="Horoz Dövüşü Retro — Tanıtım Videosu / Trailer" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <figure class="vitrin" data-panel="0" hidden>
       <img lang="tr" src="gorseller/dovus-tr.webp" alt="Arena Dövüşü" loading="lazy"><img lang="en" src="gorseller/dovus-en.webp" alt="Arena Fight" loading="lazy">
       <figcaption>
         <small lang="tr">Dövüş</small><small lang="en">Fight</small>
