@@ -76,3 +76,6 @@ h1, h2, h3 { font-family: "Archivo Black", "Arial Black", sans-serif; font-weigh
 .indirme-dugmesi-metin > span:last-child { display: flex; align-items: center; justify-content: center; gap: 8px; }
 .indirme-ayrac { font-weight: 700; color: var(--yazi); }
 @media (max-width: 480px) { .indirme-secenekleri { flex-direction: column; } }
+.alt-youtube { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; vertical-align: middle; color: #ff4545; border-radius: 8px; }
+.alt-youtube:hover { color: #ff7373; background: var(--kart2); }
+.alt-youtube svg { width: 24px; height: 24px; }
