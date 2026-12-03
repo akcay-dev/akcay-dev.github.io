@@ -69,3 +69,10 @@ h1, h2, h3 { font-family: "Archivo Black", "Arial Black", sans-serif; font-weigh
 .alt .kap { padding-top: 24px; padding-bottom: 36px; color: var(--soluk); font-size: .95rem; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
 .indirme-qr { display: grid; justify-items: center; gap: 6px; margin: 16px 0 0; color: var(--yazi); font-size: .8rem; }
 .indirme-qr img { display: block; width: 150px; height: 150px; }
+.indirme-secenekleri { align-items: center; gap: 16px; }
+.indirme-secenekleri .indirme-qr { margin: 0; }
+.indirme-dugmesi { min-height: 68px; padding: 8px 18px; font-size: 1.15rem; line-height: 1.15; }
+.indirme-dugmesi-metin { display: grid; gap: 5px; }
+.indirme-dugmesi-metin > span:last-child { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.indirme-ayrac { font-weight: 700; color: var(--yazi); }
+@media (max-width: 480px) { .indirme-secenekleri { flex-direction: column; } }
