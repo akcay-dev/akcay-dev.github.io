@@ -67,3 +67,7 @@ h1, h2, h3 { font-family: "Archivo Black", "Arial Black", sans-serif; font-weigh
 .son h2 { font-size: clamp(1.6rem, 4.5vw, 2.4rem); color: var(--seftali); margin: 0 0 18px; }
 .alt { border-top: 1px solid var(--cizgi); margin-top: 24px; }
 .alt .kap { padding-top: 24px; padding-bottom: 36px; color: var(--soluk); font-size: .95rem; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+.kahraman .dugmeler { align-items: center; }
+.indirme-qr { display: grid; justify-items: center; gap: 6px; margin: 0; color: var(--yazi); font-size: .8rem; }
+.indirme-qr img { display: block; width: 120px; height: 120px; }
+@media (max-width: 520px) { .indirme-qr { flex-basis: 100%; order: 1; } }
